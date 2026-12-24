@@ -1,0 +1,44 @@
+{
+  "content_type": "application/json",
+  "bytes": 704,
+  "free_tier_eligible": true,
+  "tags": [
+    {
+      "name": "App-Name",
+      "value": "RecallProof"
+    },
+    {
+      "name": "App-Version",
+      "value": "1"
+    },
+    {
+      "name": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "name": "RecallProof-Project",
+      "value": "invoice-extractor"
+    },
+    {
+      "name": "RecallProof-Version",
+      "value": "1.0.1"
+    },
+    {
+      "name": "RecallProof-Status",
+      "value": "revoked"
+    },
+    {
+      "name": "RecallProof-Reason",
+      "value": "consent-withdrawn"
+    },
+    {
+      "name": "RecallProof-Manifest-Id",
+      "value": "347134e94e0fd14adc3e5c0822849fae1c0698d20e2eea6b484403438d0cfdc8"
+    },
+    {
+      "name": "RecallProof-Supersedes",
+      "value": "ca2b839c336f1afacbed16da9366734b7b340d48a944163ec45839a78a185376"
+    }
+  ],
+  "payload_sha256": "433aab87d93850fb97694a7aed8f4683eb2ca829e51543a3b3f1a2caeadcb372"
+}
