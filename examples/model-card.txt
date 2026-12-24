@@ -1,0 +1,1 @@
+model: tiny-invoice-extractor v1 (weights hash placeholder for demo)
