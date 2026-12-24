@@ -1,0 +1,22 @@
+{
+  "schema": "recallproof/manifest@1",
+  "project": "invoice-extractor",
+  "version": "1.0.0",
+  "status": "active",
+  "reason": "initial-release",
+  "note": "",
+  "created_at": "2026-12-24T14:29:05Z",
+  "supersedes": null,
+  "artifacts": [
+    {
+      "role": "dataset",
+      "sha256": "05db20efd210861cf924d5ae2c7d94ee886ec33d09419eafa7c1b6ac27c73593"
+    },
+    {
+      "role": "model",
+      "sha256": "609a001fcda57f421598bd72a979f0b80f29ed3fdb8fe7af37764ce52d9bfb5f"
+    }
+  ],
+  "artifact_merkle_root": "c4a204430496bc01ae4e1305e9bf496b74d2337a2fd31c43960db30cd40c0b21",
+  "manifest_id": "2323ca4c682635c933bd89165a34209af2d2bf2f6f666ef800615da2095f50c3"
+}
