@@ -1,0 +1,16 @@
+{
+  "heads": [
+    "347134e94e0fd14adc3e5c0822849fae1c0698d20e2eea6b484403438d0cfdc8"
+  ],
+  "broken_links": [],
+  "fork": false,
+  "current_status": "revoked",
+  "current_version": "1.0.1",
+  "reason": "consent-withdrawn",
+  "usable": false,
+  "history": [
+    "1.0.0:active",
+    "1.0.1:corrected",
+    "1.0.1:revoked"
+  ]
+}
