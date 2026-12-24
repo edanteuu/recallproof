@@ -1,0 +1,22 @@
+{
+  "deployment_strategy": "Simple",
+  "replica_count": 1,
+  "container_timeout_minutes": 30,
+  "image": "python:3.12-slim",
+  "command": [
+    "python",
+    "recallproof.py",
+    "audit",
+    "--manifest-id",
+    "347134e94e0fd14adc3e5c0822849fae1c0698d20e2eea6b484403438d0cfdc8"
+  ],
+  "env": {
+    "RECALLPROOF_PROJECT": "invoice-extractor",
+    "RECALLPROOF_MERKLE_ROOT": "226c9a8b189f0e9034babc2eb368297f7ad6d69e0e31ea5d400e1c1b4c399f6d"
+  },
+  "credit_guardrails": {
+    "strategy_must_not_be": "Infinite",
+    "stop_when_idle": true,
+    "note": "At $0.48/h (RTX 5090 market in the hackathon guide) a 30-minute audit costs ~$0.24 of the $70 participant credits."
+  }
+}
